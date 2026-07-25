@@ -1,0 +1,12 @@
+.env
+__pycache__/
+*.py[cod]
+.mypy_cache/
+venv/
+.venv/
+*.db
+tempCodeRunnerFile.*
+outputs/
+*.wav
+*.png
+faiss_db/
